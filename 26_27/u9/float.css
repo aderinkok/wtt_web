@@ -1,0 +1,18 @@
+p {
+  background-color: yellow!important;
+}
+
+#myid {
+  background-color: blue;
+}
+
+.myclass {
+  background-color: gray;
+}
+
+img {
+  float: left;
+  margin-right: 15px;
+  width: 200px;
+  height: 200px;  
+}
